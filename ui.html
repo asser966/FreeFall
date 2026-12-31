@@ -1,0 +1,80 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Freefall</title>
+<meta name="claude:search" content="A clickable mock-up of Freefall, a skydiving chat app. Try themes, sample chat, captions, mute and a guided Help tour. Replies are scripted.">
+<style>
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);--s:#0b2545;--b:#eef6fd;--p:#fff;--t:#0b2545}
+body{margin:0;padding:12px;background:var(--b);color:var(--t);font:15px system-ui}
+body[data-t=Night]{--s:#05070d;--b:#10141f;--p:#1a2030;--t:#e8eefc}
+body[data-t=Sunset]{--s:#4a1942;--b:#ffe8dc;--p:#fff8f4;--t:#3b1134}
+body[data-t=Glass]{--s:#0b2545aa;--b:linear-gradient(135deg,#a9ccf5,#e9d8f7,#ffd9c2);--p:#ffffff88;background:var(--b) fixed}
+main{max-width:760px;margin:auto}
+.row{display:flex;flex-wrap:wrap;gap:6px}
+#side{background:var(--s);padding:8px;border-radius:12px}
+button,select,input{font:inherit;padding:9px 12px;border:1px solid #8886;border-radius:12px;background:#fff;color:#0b2545}
+.hl{background:#ffe100;outline:3px solid #ff6a1a}
+#v,#tip{background:var(--p);border-radius:12px;padding:12px;margin:10px 0;white-space:pre-wrap}
+#v{height:calc(100vh - 334px);min-height:200px;overflow:auto}
+#login{position:fixed;inset:0;background:var(--b);display:grid;place-content:center;gap:10px}
+#login[hidden]{display:none}
+#cap{background:#000;color:#fff;font-size:20px;padding:10px;border-radius:12px;margin-bottom:10px}
+input{flex:1;min-width:100%}
+main>*{animation:in .4s ease both}
+body,#side,#v,#tip,button{transition:background-color .35s,color .35s,transform .15s}
+button:active{transform:scale(.94)}
+body[data-t=Glass] :is(#side,#v,#tip){backdrop-filter:blur(20px) saturate(1.8);-webkit-backdrop-filter:blur(20px) saturate(1.8);border:1px solid #fff9;box-shadow:0 8px 24px #0b254522,inset 0 1px 0 #fff9}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+footer{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:10px;font-weight:600;font-size:18px}
+#chute,.chute{animation:float 4s ease-in-out infinite;transform-origin:50% 0}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(12px) rotate(4deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body><main>
+<div id="side" class="row"></div>
+<div id="tip" hidden aria-live="polite"></div>
+<div id="v" aria-live="polite"></div>
+<div id="cap" hidden></div>
+<form id="f" class="row"><input id="i" aria-label="Message" placeholder="Ask about skydiving"></form>
+<footer><svg class="chute" viewBox="0 0 200 170" width="34" aria-hidden="true"><path d="M100 10Q39 20 20 80Q36 68 52 80Q54 20 100 10Z" fill="#e9631b"/><path d="M100 10Q66 20 52 80Q68 68 84 80Q81 20 100 10Z" fill="#f6f6fa"/><path d="M100 10Q92 20 84 80Q100 68 116 80Q108 20 100 10Z" fill="#e9631b"/><path d="M100 10Q119 20 116 80Q132 68 148 80Q134 20 100 10Z" fill="#f6f6fa"/><path d="M100 10Q146 20 148 80Q164 68 180 80Q161 20 100 10Z" fill="#e9631b"/><path d="M20 80L100 160" stroke="currentColor"/><path d="M52 80L100 160" stroke="currentColor"/><path d="M84 80L100 160" stroke="currentColor"/><path d="M116 80L100 160" stroke="currentColor"/><path d="M148 80L100 160" stroke="currentColor"/><path d="M180 80L100 160" stroke="currentColor"/></svg><span>Freefall ©</span></footer>
+<small style="position:fixed;left:8px;bottom:calc(4px + env(safe-area-inset-bottom,0px));font-size:10px;opacity:.7">asser966</small>
+</main>
+<div id="login"><svg id="chute" viewBox="0 0 200 170" width="180" style="margin:auto" aria-hidden="true"><path d="M100 10Q39 20 20 80Q36 68 52 80Q54 20 100 10Z" fill="#e9631b"/><path d="M100 10Q66 20 52 80Q68 68 84 80Q81 20 100 10Z" fill="#f6f6fa"/><path d="M100 10Q92 20 84 80Q100 68 116 80Q108 20 100 10Z" fill="#e9631b"/><path d="M100 10Q119 20 116 80Q132 68 148 80Q134 20 100 10Z" fill="#f6f6fa"/><path d="M100 10Q146 20 148 80Q164 68 180 80Q161 20 100 10Z" fill="#e9631b"/><path d="M20 80L100 160" stroke="currentColor"/><path d="M52 80L100 160" stroke="currentColor"/><path d="M84 80L100 160" stroke="currentColor"/><path d="M116 80L100 160" stroke="currentColor"/><path d="M148 80L100 160" stroke="currentColor"/><path d="M180 80L100 160" stroke="currentColor"/></svg><h1>Freefall</h1><input id="u" placeholder="Username" aria-label="Username"><input id="w" type="password" placeholder="Password (8+)" aria-label="Password"><div style="max-width:300px;font-size:13px"><input id="ok" type="checkbox" aria-label="I agree" style="min-width:0;flex:none"> I agree to the <a href="#" data-doc="Terms" style="color:inherit;font-weight:600">Terms</a> and <a href="#" data-doc="Conditions" style="color:inherit;font-weight:600">Conditions</a>. Control PC can use my mouse and keyboard.</div>
+<div id="doc" hidden style="max-width:300px;max-height:180px;overflow:auto;background:var(--p);border-radius:12px;padding:10px;font-size:13px;white-space:pre-wrap"></div><button data-l="in">Log in</button><button data-l="up">Sign up</button><button data-l="guest">Continue as guest</button></div>
+<script>
+const $=i=>document.getElementById(i),all=[],PREVIEW=location.protocol==='https:';let n=-1,auto=false,fresh=true;
+const mock=async(name,a)=>{if(name==='login')return {chats:[]};if(name==='send'){ev(['user',a[0]]);ev(['text','(Sample reply) The real app answers with Claude.']);ev(['done',''])}else if(name==='control'){ev(['user',a[0]]);ev(['text','(Simulated) The app would do this task.']);ev(['done',''])}else ev(['note','(Only works in the installed app: '+name+')'])};
+const api=(name,...a)=>PREVIEW?mock(name,a):window.pywebview.api[name](...a);
+function add(t){$('v').append(t);$('v').scrollTop=1e6}
+function ev([k,x]){if(k==='user'){add('You\n'+x+'\n\nFreefall\n');$('cap').textContent=''}
+else if(k==='text'){add(x);$('cap').textContent=($('cap').textContent+x).slice(-160)}
+else if(k==='done')add('\n\n');else if(k==='note')add(x+'\n\n');
+else if(k==='heard'){$('cap').textContent='You: '+x;const c=x.toLowerCase().startsWith('control ');$('i').value=c?x.slice(8):x;run(c?'control':'send')}
+else if(k==='mic')mic.textContent=x?'Stop mic':'Speak';
+else if(k==='chats')chats(x)}
+function run(kind){const t=$('i').value.trim();if(!t)return;$('i').value='';
+if(kind==='control'&&!auto&&!PREVIEW){add('Control PC is off. Restart the app and tick the permission box to use it.\n\n');return}
+api(kind,t,!!auto)}
+function make(parent,name,about,fn){const b=document.createElement('button');b.type='button';b.textContent=name;b.onclick=()=>fn(b);$(parent).append(b);all.push([b,about]);return b}
+function step(k){all.forEach(([e])=>e.classList.remove('hl'));n=k;const t=$('tip');if(n<0||n>=all.length){t.hidden=true;return}
+const [e,about]=all[n];e.classList.add('hl');t.hidden=false;t.textContent=(e.options?'Theme':e.textContent)+': '+about+'\n';
+for(const [name,to] of [['Back',Math.max(n-1,0)],['Next',n+1],['Close',-1]]){const b=document.createElement('button');b.textContent=name;b.onclick=()=>step(to);t.append(b,' ')}}
+function select(label,items,about,fn){const s=document.createElement('select');s.setAttribute('aria-label',label);items.forEach(([v,t])=>s.add(new Option(t,v)));s.onchange=()=>fn(s.value);$('side').append(s);all.push([s,about]);return s}
+select('Theme',['Sky','Night','Sunset','Glass'].map(x=>[x,x]),'Changes the colors.',v=>document.body.dataset.t=v);
+make('side','Stop','Stops a reply, voice or microphone (Ctrl+Alt+X).',()=>api('stop'));
+make('side','New chat','Starts a fresh chat.',async()=>{await api('new_chat');$('v').textContent=''});
+make('side','New window','Opens another chat window.',()=>api('new_window'));
+make('side','Help','Shows this tour. Press again to close.',()=>step(n>=0&&n<all.length?-1:0));
+make('side','Quit','Closes the app.',()=>api('quit'));
+make('side','Mute','Turns spoken replies off or on.',async b=>{b.textContent=b.textContent==='Mute'?'Unmute':'Mute';api('mute',b.textContent==='Unmute')});
+make('side','Captions on','Shows large text of replies.',b=>{const c=$('cap');c.hidden=!c.hidden;b.textContent=c.hidden?'Captions on':'Captions off'});
+const saved=select('Saved chats',[['','Saved chats']],'Signed-in users can reopen old chats.',async v=>{if(v){$('v').textContent='';add(await api('open_chat',v)||'')}});
+function chats(list){saved.length=1;list.forEach(([id,t])=>saved.add(new Option(t,id)))}
+const mic=make('f','Speak','Press to talk, press again to send. Speech goes to Google. ',()=>api('voice'));
+make('f','Send','Sends your message.',()=>run('send'));
+make('f','Control PC','Does the typed task on your computer. You approve each action.',()=>run('control'));
+$('f').onsubmit=e=>{e.preventDefault();run('send')};
+const DOCS={Terms:'Terms (tap again to close)\n\nFreefall can control your mouse and keyboard if you agree, and asks before each action. The AI can make mistakes. Use Stop or Ctrl+Alt+X. It gives no certified skydiving advice.',
+Conditions:'Conditions (tap again to close)\n\nThe AI runs on this computer through Ollama, so chats and screenshots are not sent to an online AI. The Speak button sends your voice to Google to turn it into text. Accounts and saved chats stay on this computer, unencrypted.'};
+document.querySelectorAll('[data-doc]').forEach(l=>l.onclick=e=>{e.preventDefault();const d=$('doc'),t=DOCS[l.dataset.doc];d.hidden=!d.hidden&&d.textContent===t;d.textContent=t});
+document.querySelectorAll('[data-l]').forEach(b=>b.onclick=async()=>{const r=await api('login',b.dataset.l,$('u').value,$('w').value);if(r.error)return alert(r.error);auto=$('ok').checked;$('login').hidden=true;chats(r.chats)});
+add('Type, press Speak, or start chatting.\n\n');
+</script></body></html>

@@ -1,0 +1,8 @@
+requests
+numpy
+sounddevice
+SpeechRecognition
+pynput
+pywebview
+pillow
+pyautogui
